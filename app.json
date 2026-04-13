@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "BharatLens",
+    "slug": "bharatlens",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0F1923",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1923"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        { "cameraPermission": "BharatLens needs camera to scan medicine labels." }
+      ],
+      [
+        "expo-image-picker",
+        { "photosPermission": "BharatLens needs photo access to scan labels from your gallery." }
+      ]
+    ]
+  }
+}
